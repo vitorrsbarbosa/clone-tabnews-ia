@@ -1,3 +1,5 @@
+import Confete from "./Confete";
+
 export const dynamic = "force-dynamic";
 
 async function buscarTotalDeConteudos() {
@@ -32,6 +34,7 @@ export default async function Home() {
         margin: "0 auto",
       }}
     >
+      <Confete />
       <p style={{ fontSize: "1.75rem", lineHeight: 1.4, margin: 0 }}>
         Estamos neste exato momento reconstruindo o Tabnews, um lugar na
         internet para quem trabalha com tecnologia e precisa consumir conteúdos
