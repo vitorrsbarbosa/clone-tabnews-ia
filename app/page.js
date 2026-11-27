@@ -1,12 +1,12 @@
 import Confete from "./Confete";
 
-export const dynamic = "force-dynamic";
+export const revalidate = 60;
 
 async function buscarTotalDeConteudos() {
   try {
     const resposta = await fetch(
       "https://www.tabnews.com.br/api/v1/contents?strategy=new&per_page=1",
-      { cache: "no-store" },
+      { next: { revalidate: 60 }, signal: AbortSignal.timeout(5000) },
     );
     if (!resposta.ok) return null;
     const total = Number(resposta.headers.get("x-pagination-total-rows"));
