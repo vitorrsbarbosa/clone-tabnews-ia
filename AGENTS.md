@@ -19,6 +19,8 @@
 - `npm run format`: formata os arquivos com o Prettier
 - `npm run format:check`: verifica a formatação sem alterar arquivos
 
+Um hook de pre-commit (Husky + lint-staged) roda `eslint --fix` e `prettier --write` nos arquivos staged. Erros do ESLint bloqueiam o commit.
+
 ## Convenções
 
 - Idioma: interface, código do domínio, mensagens de commit e documentação em português.
